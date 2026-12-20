@@ -1,0 +1,26 @@
+/* Stratos Ridge Rescue — full-window canvas, no page chrome. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0a1c30;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+noscript {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #eaf4fc;
+  font-size: 20px;
+}
